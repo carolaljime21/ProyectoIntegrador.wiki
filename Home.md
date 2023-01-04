@@ -23,7 +23,7 @@ Tema: MoviesDB
 | popularity | String|Popularidad de la película | Tenemos informacion de que tanta popularidad tuvo la película|
 | production_companies | String|Compañias que colaboraron en la película | Gracias a un formato JSON obtenemos información de cada compañía|
 | production_countries | String|Países en donde se fue desarrollando la película | Gracias a un formato JSON obtenemos información de cada país|
-| release_date | String| Fecha de lanzamiento| - |
+| release_date | String| Una fecha | Fecha de lanzamiento de la película |
 | revenue | String| Ingresos de la película| Conocemos una gran cantidad de cifras que nos dan a conocer los ingresos que tuvo cada película|
 | runtime | String| Tiempo de duración| Duración de la película dada en minutos|
 | spoken_languages | String| Lenguajes de los que dispone la película| Lenguajes en los que está narrada y traducida la película|
