@@ -9,19 +9,30 @@ Materia: Programacion funcional y reactiva
 
 Tema: MoviesDB
 
-| NOMBRE | TIPO | PROPÒSITO | PBSERVACIOINES | 
+| NOMBRE | TIPO | PROPÓSITO | OBSERVACIOINES | 
 | -- | -- | -- | -- |
-| index | TIPO | PROPÒSITO | PBSERVACIOINES |
-| budget | TIPO | PROPÒSITO | PBSERVACIOINES |
-| genres | TIPO | PROPÒSITO | PBSERVACIOINES |
-| homepage | TIPO | PROPÒSITO | PBSERVACIOINES |
-| id | TIPO | PROPÒSITO | PBSERVACIOINES |
-| keywords | TIPO | PROPÒSITO | PBSERVACIOINES |
-| original_lenguage | TIPO | PROPÒSITO | PBSERVACIOINES |
-| original_title | TIPO | PROPÒSITO | PBSERVACIOINES |
-| overview | TIPO | PROPÒSITO | PBSERVACIOINES |
-| popularity | TIPO | PROPÒSITO | PBSERVACIOINES |
-| production_companies | TIPO | PROPÒSITO | PBSERVACIOINES |
-| production_countries | TIPO | PROPÒSITO | PBSERVACIOINES |
-| production_countries | TIPO | PROPÒSITO | PBSERVACIOINES |
-| production_countries | TIPO | PROPÒSITO | PBSERVACIOINES |
+| index | String |  | |
+| budget | String|  | |
+| genres | String|  | |
+| homepage | String| | |
+| id | String| | |
+| keywords | String| | |
+| original_lenguage | String| | |
+| original_title | String| | |
+| overview | String| | |
+| popularity | String| | |
+| production_companies | String| | |
+| production_countries | String| | |
+| release_date | String| | |
+| revenue | String| | |
+| runtime | String| | |
+| spoken_languages | String| | |
+| status | String| | |
+| tagline | String| | |
+| title | String| | |
+| vote_average | String| | |
+| vote_count | String| | |
+| cast | String| | |
+| crew | String| | |
+| director | String| | |
+
