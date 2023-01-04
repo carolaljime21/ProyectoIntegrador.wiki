@@ -11,7 +11,7 @@ Tema: MoviesDB
 
 | NOMBRE | TIPO | PROPÓSITO | OBSERVACIOINES | 
 | -- | -- | -- | -- |
-| index | String |  | |
+| index | String | | |
 | budget | String|  | |
 | genres | String|  | |
 | homepage | String| | |
