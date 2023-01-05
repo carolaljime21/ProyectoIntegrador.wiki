@@ -51,7 +51,7 @@ Tema: MoviesDB
 | vote_count | Aproximado del conteo de votos que obtuvo la película|
 
 
-2. ANALISIS DE DATOS DE TABLAS DE TEXTO
+3. ANALISIS DE DATOS DE TABLAS DE TEXTO
 
 | NOMBRE | ANALISIS |
 | -- | -- | 
