@@ -9,6 +9,8 @@ Materia: Programacion funcional y reactiva
 
 Tema: MoviesDB
 
+1. TABLA DE DATOS
+
 | NOMBRE | TIPO | PROPÓSITO | OBSERVACIOINES | 
 | -- | -- | -- | -- |
 | index | String |Posición de la película en la tabla | Podemos ubicar de mejor manera la posición de la película dentro de nuestra tabla|
@@ -18,7 +20,7 @@ Tema: MoviesDB
 | id | String| Identificación de la película | Código que le dan a la película para poder identificarla|
 | keywords | String| Palabras claves de la película | Palabras que nos ayudan a estar mas dentro del contexto de la película|
 | original_lenguage | String| Lenguaje original de la película| Lenguaje en el que la película fue creada originalmente|
-| original_title | String|Yítula de la película | Título con el que se desarrolló desde un inicio la película|
+| original_title | String|Título de la película | Título con el que se desarrolló desde un inicio la película|
 | overview | String| Descripción previa de la película| Nos da un pequeño contexto de lo que va a tratar la película|
 | popularity | String|Popularidad de la película | Tenemos informacion de que tanta popularidad tuvo la película|
 | production_companies | String|Compañias que colaboraron en la película | Gracias a un formato JSON obtenemos información de cada compañía|
@@ -35,4 +37,36 @@ Tema: MoviesDB
 | cast | String| Actores y actrices de la película| Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, etc. De los actores y actrices de cada película |
 | crew | String| Equipo de producción de la película | Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, funcion, etc. De los miembros del equipo de porducción de cada película |
 | director | String| Director de la película| Nombre y apellido del director de cada película|
+
+2. ANALISIS DE DATOS DE TABLAS NUMÉRICAS
+
+| NOMBRE | ANÁLISIS | 
+| -- | -- |
+| index |  Enumera las películas y junto con sus características que se tratan en el documento |
+| budget | Cantidad que nos permite conocer el presupuesto que se ha invertido en la película| 
+| id | Cifra numérica que nos ayudará a identifcar a cada película sin necesidad del título ya que este id es único en cada película |
+| popularity | Nos da un aproximado del impacto que ha tenido esta película en su momento|
+| revenue | Cantidad que nos permite conocer las ganancias de cada película| 
+| runtime | Tiempo de duración de la película expresanda en segundos|
+| vote_average | Cantidad en promedio de la cantidad de votos que recibió cada película |
+| vote_count | Aproximado del conteo de votos que obtuvo la película|
+
+
+2. ANALISIS DE DATOS DE TABLAS DE TEXTO
+
+| NOMBRE | ANALISIS |
+| -- | -- | 
+| genres | Esta tabla nos permite conocer el tipo o género de cada película como fantaía, crimen, acción, aventura, drama, etc.| 
+| homepage | Es una cadena en la cual está escrito un link, el mismo que al buscarlo en algún navegador web nos dirige hacia la página de la película, en la cual nos brinda informacion de la misma y un poco de multimedia | 
+| keywords | Unas cuantas palabras claves que nos ayudan a tener un poco del contexto de la película| 
+| original_lenguage | Lenguaje en el que la película se creo originalmente, en su mayoria en "en/ingles/english"|
+| original_title | Título el cual el director de la película decidicó crear originalmente la película |
+| overview | Previa reseña de la película para entrar un poco mas en contexto de la misma, un pequeño resumen de lo que pasará a lo largo de la misma|
+| release_date | Fecha en la cual se plublicó la película| 
+| spoken_languages | Lenguajes en los que se logró traducir la película, tomando en cuenta el lenguaje original de la misma| 
+| status | Estado en el que se encuentra la película, en su maypría todos publicados|
+| tagline | Nos hace referencia a una pequeña frase o un pequeño eslogan que identifica a la película|
+| title | El título con el cual fue publicada la película|
+| director | Aquí unicamente encontramos el nombre y el apellido del productor de cada película| 
+
 
