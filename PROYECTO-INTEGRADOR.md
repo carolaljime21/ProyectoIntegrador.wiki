@@ -1,4 +1,3 @@
-PROYECTO INTEGRADOR
 
 Integrantes: 
 - Carolina Alvarado Jimenez
