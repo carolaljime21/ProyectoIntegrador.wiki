@@ -10,7 +10,7 @@ Tema: MoviesDB
 
 1. TABLA DE DATOS
 
-| NOMBRE | TIPO QUE ES| TIPO QUE DEBERIA SER | PROPÓSITO | OBSERVACIONES | 
+| NOMBRE | TIPO DATO| REFERENCIA DATO | PROPÓSITO | OBSERVACIONES | 
 | -- | -- | -- | -- | -- |
 | index | String | -- |Posición de la película en la tabla | Podemos ubicar de mejor manera la posición de la película dentro de nuestra tabla|
 | budget | String| -- | Presupuesto de la película | Podemos conocer el presuesto que se ocupó en el desarrollo de la película |
