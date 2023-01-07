@@ -19,7 +19,7 @@ Tema: MoviesDB
 | id | String| Int | Identificación de la película | Código que le dan a la película para poder identificarla|
 | keywords | String| String | Palabras claves de la película | Palabras que nos ayudan a estar mas dentro del contexto de la película|
 | original_lenguage | String| String | Lenguaje original de la película| Lenguaje en el que la película fue creada originalmente|
-| original_title | String| -- |Título de la película | Título con el que se desarrolló desde un inicio la película|
+| original_title | String| String |Título de la película | Título con el que se desarrolló desde un inicio la película|
 | overview | String| -- | Descripción previa de la película| Nos da un pequeño contexto de lo que va a tratar la película|
 | popularity | String| -- |Popularidad de la película | Tenemos informacion de que tanta popularidad tuvo la película|
 | production_companies | String| J-son |Compañias que colaboraron en la película | Gracias a un formato JSON obtenemos información de cada compañía|
