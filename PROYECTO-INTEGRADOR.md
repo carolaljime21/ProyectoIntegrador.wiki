@@ -33,7 +33,7 @@ Tema: MoviesDB
 | title | String| String |Título de la película | - |
 | vote_average | String| Double |Votos en promedio de la película | - |
 | vote_count | String| Double |Conteo de votos de la película | - |
-| cast | String| JSON | Actores y actrices de la película| Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, etc. De los actores y actrices de cada película |
+| cast | String| String | Actores y actrices de la película| Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, etc. De los actores y actrices de cada película |
 | crew | String| JSON | Equipo de producción de la película | Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, funcion, etc. De los miembros del equipo de porducción de cada película |
 | director | String| String | Director de la película| Nombre y apellido del director de cada película|
 
