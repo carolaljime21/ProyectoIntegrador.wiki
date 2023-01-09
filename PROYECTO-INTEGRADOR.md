@@ -22,8 +22,8 @@ Tema: MoviesDB
 | original_title | String| String |Título de la película | Título con el que se desarrolló desde un inicio la película|
 | overview | String| String | Descripción previa de la película| Nos da un pequeño contexto de lo que va a tratar la película|
 | popularity | String| Double |Popularidad de la película | Tenemos informacion de que tanta popularidad tuvo la película|
-| production_companies | String| J-son |Compañias que colaboraron en la película | Gracias a un formato JSON obtenemos información de cada compañía|
-| production_countries | String| J-son |Países en donde se fue desarrollando la película | Gracias a un formato JSON obtenemos información de cada país|
+| production_companies | String| JSON |Compañias que colaboraron en la película | Gracias a un formato JSON obtenemos información de cada compañía|
+| production_countries | String| JSON |Países en donde se fue desarrollando la película | Gracias a un formato JSON obtenemos información de cada país|
 | release_date | String| String | Fecha | Fecha de lanzamiento de la película |
 | revenue | String| Double | Ingresos de la película| Conocemos una gran cantidad de cifras que nos dan a conocer los ingresos que tuvo cada película|
 | runtime | String| Double | Tiempo de duración| Duración de la película dada en minutos|
@@ -33,8 +33,8 @@ Tema: MoviesDB
 | title | String| String |Título de la película | - |
 | vote_average | String| Double |Votos en promedio de la película | - |
 | vote_count | String| Double |Conteo de votos de la película | - |
-| cast | String| String | Actores y actrices de la película| Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, etc. De los actores y actrices de cada película |
-| crew | String| String | Equipo de producción de la película | Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, funcion, etc. De los miembros del equipo de porducción de cada película |
+| cast | String| JSON | Actores y actrices de la película| Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, etc. De los actores y actrices de cada película |
+| crew | String| JSON | Equipo de producción de la película | Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, funcion, etc. De los miembros del equipo de porducción de cada película |
 | director | String| String | Director de la película| Nombre y apellido del director de cada película|
 
 2. ANALISIS DE DATOS DE TABLAS NUMÉRICAS
