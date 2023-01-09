@@ -20,22 +20,22 @@ Tema: MoviesDB
 | keywords | String| String | Palabras claves de la película | Palabras que nos ayudan a estar mas dentro del contexto de la película|
 | original_lenguage | String| String | Lenguaje original de la película| Lenguaje en el que la película fue creada originalmente|
 | original_title | String| String |Título de la película | Título con el que se desarrolló desde un inicio la película|
-| overview | String| -- | Descripción previa de la película| Nos da un pequeño contexto de lo que va a tratar la película|
-| popularity | String| -- |Popularidad de la película | Tenemos informacion de que tanta popularidad tuvo la película|
+| overview | String| String | Descripción previa de la película| Nos da un pequeño contexto de lo que va a tratar la película|
+| popularity | String| Double |Popularidad de la película | Tenemos informacion de que tanta popularidad tuvo la película|
 | production_companies | String| J-son |Compañias que colaboraron en la película | Gracias a un formato JSON obtenemos información de cada compañía|
 | production_countries | String| J-son |Países en donde se fue desarrollando la película | Gracias a un formato JSON obtenemos información de cada país|
-| release_date | String| -- | Fecha | Fecha de lanzamiento de la película |
-| revenue | String| -- | Ingresos de la película| Conocemos una gran cantidad de cifras que nos dan a conocer los ingresos que tuvo cada película|
-| runtime | String| -- | Tiempo de duración| Duración de la película dada en minutos|
-| spoken_languages | String| -- | Lenguajes de los que dispone la película| Lenguajes en los que está narrada y traducida la película|
-| status | String| -- |Estado en la que se encuentra la película | Podemos conocer cual es el estado de la película (Publicada, en proceso, etc)|
-| tagline | String| -- | Eslogan basada en la película| Frase que define a la película|
-| title | String| -- |Título de la película | - |
-| vote_average | String| -- |Votos en promedio de la película | - |
-| vote_count | String| -- |Conteo de votos de la película | - |
-| cast | String| -- | Actores y actrices de la película| Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, etc. De los actores y actrices de cada película |
-| crew | String| -- | Equipo de producción de la película | Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, funcion, etc. De los miembros del equipo de porducción de cada película |
-| director | String| -- | Director de la película| Nombre y apellido del director de cada película|
+| release_date | String| String | Fecha | Fecha de lanzamiento de la película |
+| revenue | String| Double | Ingresos de la película| Conocemos una gran cantidad de cifras que nos dan a conocer los ingresos que tuvo cada película|
+| runtime | String| Double | Tiempo de duración| Duración de la película dada en minutos|
+| spoken_languages | String| String | Lenguajes de los que dispone la película| Lenguajes en los que está narrada y traducida la película|
+| status | String| String |Estado en la que se encuentra la película | Podemos conocer cual es el estado de la película (Publicada, en proceso, etc)|
+| tagline | String| String | Eslogan basada en la película| Frase que define a la película|
+| title | String| String |Título de la película | - |
+| vote_average | String| Double |Votos en promedio de la película | - |
+| vote_count | String| Double |Conteo de votos de la película | - |
+| cast | String| String | Actores y actrices de la película| Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, etc. De los actores y actrices de cada película |
+| crew | String| String | Equipo de producción de la película | Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, funcion, etc. De los miembros del equipo de porducción de cada película |
+| director | String| String | Director de la película| Nombre y apellido del director de cada película|
 
 2. ANALISIS DE DATOS DE TABLAS NUMÉRICAS
 
