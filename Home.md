@@ -125,6 +125,61 @@ Promedio de conteo de votos sin ceros: 699,244252
 
 ![conteovotos](https://user-images.githubusercontent.com/92696939/216457269-39f33e5c-4772-48b8-ba74-1d25165823c1.png)
 
+## *3. ANALISIS DE COLUMNAS DE TEXTO*
+
+### Genero / Genere
+
+El genero menos utilizado es: (Adventure Action Thriller Mystery,1) 
+
+El genero mas utilizado es: (Drama,370) 
+
+![genres](https://user-images.githubusercontent.com/92696939/216461987-4d357876-69cd-4d8e-af5a-1b72bd7bcc70.png)
+
+### Lenguaje Original / Original Language
+
+El codigo menos utilizado es: (is,1) 
+
+El codigo mas utilizado es: (en,4505)
+
+![lenguajeor](https://user-images.githubusercontent.com/92696939/216462020-37f56365-dbeb-4e07-b6e1-b69ba7cd2170.png)
+
+### Titulo Original / Original Title
+
+El titulo menos utilizado es: (Skyfall,1) 
+
+El titulo mas utilizado es: (Batman,2)
+
+### Fecha de Lanzamiento / Release Date
+
+La fecha menos lanzamientos fue: (1996-07-24,1) 
+
+La fecha con mas lanzamientos fue: (2006-01-01,10)
+
+![date](https://user-images.githubusercontent.com/92696939/216462075-8c4b9f38-e7c7-4bf3-86a2-26b1b2adbd95.png)
+
+### Estado / Status
+
+El estado menos utilizado fue: (Post Production,3)
+
+El estado mas utilizado fue: (Released,4795)
+
+![status](https://user-images.githubusercontent.com/92696939/216462101-d008f03f-3a8b-44a2-ad96-7df130e9c172.png)
+
+### Titulo / Title
+
+El titulo con menos apariciones fue: (Down & Out With The Dolls,1) 
+
+El titulo con mas apariciones fue: (Batman,2) 
+
+### Director / Director
+
+El director con menos apariciones fue: (Greg Coolidge,1) 
+
+El director con mas apariciones fue: (Steven Spielberg,27) 
+
+![director](https://user-images.githubusercontent.com/92696939/216462128-fc67024c-9207-4374-a9e3-fd557970715f.png)
+
+
 
  
 
