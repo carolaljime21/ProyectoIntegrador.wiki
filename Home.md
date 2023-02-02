@@ -95,8 +95,37 @@ Promedio duración con ceros: 106,875859
 
 Promedio duración sin ceros: 107,660722
 
-Grafica
 ![duración](https://user-images.githubusercontent.com/92696939/216456426-d3f148e2-96bc-4191-9c8c-a3754002d9cc.png)
+
+### Votos en Promedio / Vote Average
+
+Pelicula con mayor promedio de votos: (Stiff Upper Lips,10.0)
+
+Pelicula con menor promedio de votos: (Black Water Transit,0.0)
+
+Pelicula con menor promedio de votos sin 0: (Dwegons,0.5)
+
+Promedio de votos en promedio con ceros: 6,092172
+
+Promedio de votos en promedio sin ceros: 6,173143 
+
+![votospromedio](https://user-images.githubusercontent.com/92696939/216456983-fb334e07-1b53-4a7e-8879-544bfe0357d0.png)
+
+### Conteo de Votos / Vote Count
+
+Pelicula con mayor conteo de votos: (Inception,13752.0)
+
+Pelicula con menor conteo de votos: (Black Water Transit,0.0)
+
+Pelicula con menor conteo de votos sin 0: (Déjà Vu,1.0)
+
+Promedio de conteo de votos con ceros: 690,217989
+
+Promedio de conteo de votos sin ceros: 699,244252
+
+![conteovotos](https://user-images.githubusercontent.com/92696939/216457269-39f33e5c-4772-48b8-ba74-1d25165823c1.png)
+
+
  
 
 
