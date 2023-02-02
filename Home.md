@@ -1,4 +1,4 @@
-**PROYECTO INTEGRADOR**
+# **PROYECTO INTEGRADOR**
 
 Integrantes: 
 - Carolina Alvarado Jimenez
@@ -9,7 +9,7 @@ Materia: Programacion funcional y reactiva
 
 Tema: MoviesDB
 
-1. TABLA DE DATOS
+## *1. TABLA DE DATOS*
 
 | NOMBRE | TIPO DATO| REFERENCIA DATO | PROPÓSITO | OBSERVACIONES | 
 | -- | -- | -- | -- | -- |
@@ -38,33 +38,67 @@ Tema: MoviesDB
 | crew | String| JSON | Equipo de producción de la película | Gracias a un formato JSON obtenemos informacion concreta como el nombre, edad, genero, funcion, etc. De los miembros del equipo de porducción de cada película |
 | director | String| String | Director de la película| Nombre y apellido del director de cada película|
 
-2. ANALISIS DE DATOS DE TABLAS NUMÉRICAS
+## *2. ANALISIS DE COLUMNAS NUMERICAS*
+### Presuspuesto / Budget
 
-| NOMBRE | ANÁLISIS | 
-| -- | -- |
-| index |  Enumera las películas y junto con sus características que se tratan en el documento |
-| budget | Cantidad que nos permite conocer el presupuesto que se ha invertido en la película| 
-| id | Cifra numérica que nos ayudará a identifcar a cada película sin necesidad del título ya que este id es único en cada película |
-| popularity | Nos da un aproximado del impacto que ha tenido esta película en su momento|
-| revenue | Cantidad que nos permite conocer las ganancias de cada película| 
-| runtime | Tiempo de duración de la película expresanda en segundos|
-| vote_average | Cantidad en promedio de la cantidad de votos que recibió cada película |
-| vote_count | Aproximado del conteo de votos que obtuvo la película|
+Pelicula con mayor presupuesto: (Pirates of the Caribbean: On Stranger Tides,380000000)
+
+Pelicula con menor presupuesto: (The Cat in the Hat,0)
+
+Pelicula con menor presupuesto sin 0: (Modern Times,1)
 
 
-3. ANALISIS DE DATOS DE TABLAS DE TEXTO
+Promedio presupuesto con ceros: 429809
 
-| NOMBRE | ANALISIS |
-| -- | -- | 
-| genres | Esta tabla nos permite conocer el tipo o género de cada película como fantaía, crimen, acción, aventura, drama, etc.| 
-| homepage | Es una cadena en la cual está escrito un link, el mismo que al buscarlo en algún navegador web nos dirige hacia la página de la película, en la cual nos brinda informacion de la misma y un poco de multimedia | 
-| keywords | Unas cuantas palabras claves que nos ayudan a tener un poco del contexto de la película| 
-| original_lenguage | Lenguaje en el que la película se creo originalmente, en su mayoria en "en/ingles/english"|
-| original_title | Título el cual el director de la película decidicó crear originalmente la película |
-| overview | Previa reseña de la película para entrar un poco mas en contexto de la misma, un pequeño resumen de lo que pasará a lo largo de la misma|
-| release_date | Fecha en la cual se plublicó la película| 
-| spoken_languages | Lenguajes en los que se logró traducir la película, tomando en cuenta el lenguaje original de la misma| 
-| status | Estado en el que se encuentra la película, en su maypría todos publicados|
-| tagline | Nos hace referencia a una pequeña frase o un pequeño eslogan que identifica a la película|
-| title | El título con el cual fue publicada la película|
-| director | Aquí unicamente encontramos el nombre y el apellido del productor de cada película| 
+Promedio presupuesto sin ceros: 548160 
+
+![presupuestos](https://user-images.githubusercontent.com/92696939/216454730-8de7cb54-d355-409f-9b80-b91a4ab3a511.png)
+
+### Popularidad / Popularity
+
+Pelicula con mayor popularidad: (Minions,875.581305)
+
+Pelicula con menor popularidad: (America Is Still the Place,0.0)
+
+Pelicula con menor popularidad (sin 0): (Alien Zone,3.7200000000000004E-4)
+
+
+Promedio propularidad con ceros: 21,492301
+
+Promedio popularidad sin ceros: 429898 
+
+![popularidad](https://user-images.githubusercontent.com/92696939/216454993-04849c68-5a30-41b2-9e55-a291eeec269e.png)
+
+### Ingresos / Revenue
+
+Pelicula con mayores ingresos: (Avatar,2.787965087E9)
+
+Pelicula con menores ingresos: (The Lovers,0.0)
+
+Pelicula con menores ingresos (sin 0): (Split Second,5.0)
+
+Promedio ingresos con ceros: 82260638,651676
+
+Promedio ingresos sin ceros: 117031352,915877 
+
+![ingresos](https://user-images.githubusercontent.com/92696939/216455945-14af87c5-37d6-4f0f-acc5-5fd3d223ebaa.png)
+
+### Tiempo Duración / Run Time 
+
+Pelicula con mayor duración: (Carlos,338.0)
+
+Pelicula con menor duración: (The Tooth Fairy,0.0)
+
+Pelicula con menor duración sin 0: (Død snø,14.0)
+
+Promedio duración con ceros: 106,875859
+
+Promedio duración sin ceros: 107,660722
+
+Grafica
+![duración](https://user-images.githubusercontent.com/92696939/216456426-d3f148e2-96bc-4191-9c8c-a3754002d9cc.png)
+ 
+
+
+
+
