@@ -177,7 +177,8 @@ El director con menos apariciones fue: (Greg Coolidge,1)
 
 El director con mas apariciones fue: (Steven Spielberg,27) 
 
-![director](https://user-images.githubusercontent.com/92696939/216462128-fc67024c-9207-4374-a9e3-fd557970715f.png)
+![director](https://user-images.githubusercontent.com/92696939/216462881-f8c2883b-ab0a-4d99-ba2a-0c535e940b3c.png)
+
 
 
 
