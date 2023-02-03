@@ -41,59 +41,56 @@ Tema: MoviesDB
 ## *2. ANALISIS DE COLUMNAS NUMERICAS*
 ### Presuspuesto / Budget
 
-Pelicula con mayor presupuesto: (Pirates of the Caribbean: On Stranger Tides,380000000)
+|Pelicula con mayor presupuesto |Pirates of the Caribbean: On Stranger Tides | 380000000) |
+| -- | -- | -- |
+|Pelicula con menor presupuesto| The Cat in the Hat | 0 |
+|Pelicula con menor presupuesto sin 0 | Modern Times | 1 |
 
-Pelicula con menor presupuesto: (The Cat in the Hat,0)
 
-Pelicula con menor presupuesto sin 0: (Modern Times,1)
-
-
-Promedio presupuesto con ceros: 429809
-
-Promedio presupuesto sin ceros: 548160 
+|Promedio presupuesto con ceros | 429809 |
+|-- | -- |
+|Promedio presupuesto sin ceros | 548160 |
 
 ![presupuestos](https://user-images.githubusercontent.com/92696939/216454730-8de7cb54-d355-409f-9b80-b91a4ab3a511.png)
 
 ### Popularidad / Popularity
 
-Pelicula con mayor popularidad: (Minions,875.581305)
+|Pelicula con mayor popularidad | Minions | 875.581305 |
+| -- | -- | -- |
+|Pelicula con menor popularidad |America Is Still the Place|0.0|
+|Pelicula con menor popularidad (sin 0)| Alien Zone|3.7200000000000004E-4|
 
-Pelicula con menor popularidad: (America Is Still the Place,0.0)
 
-Pelicula con menor popularidad (sin 0): (Alien Zone,3.7200000000000004E-4)
-
-
-Promedio propularidad con ceros: 21,492301
-
-Promedio popularidad sin ceros: 429898 
+|Promedio propularidad con ceros| 21,492301|
+|--|--|
+|Promedio popularidad sin ceros| 429898 |
 
 ![popularidad](https://user-images.githubusercontent.com/92696939/216454993-04849c68-5a30-41b2-9e55-a291eeec269e.png)
 
 ### Ingresos / Revenue
 
-Pelicula con mayores ingresos: (Avatar,2.787965087E9)
+|Pelicula con mayores ingresos| Avatar | 2.787965087E9|
+|--|--|--|
+|Pelicula con menores ingresos| The Lovers | 0.0 |
+|Pelicula con menores ingresos (sin 0)| Split Second|5.0|
 
-Pelicula con menores ingresos: (The Lovers,0.0)
-
-Pelicula con menores ingresos (sin 0): (Split Second,5.0)
-
-Promedio ingresos con ceros: 82260638,651676
-
-Promedio ingresos sin ceros: 117031352,915877 
+|Promedio ingresos con ceros| 82260638|651676|
+|--|--|--|
+|Promedio ingresos sin ceros| 117031352|915877 |
 
 ![ingresos](https://user-images.githubusercontent.com/92696939/216455945-14af87c5-37d6-4f0f-acc5-5fd3d223ebaa.png)
 
 ### Tiempo Duración / Run Time 
 
-Pelicula con mayor duración: (Carlos,338.0)
+|Pelicula con mayor duración| Carlos | 338.0 |
+|--|--|--|
+|Pelicula con menor duración| The Tooth Fairy | 0.0 |
+|Pelicula con menor duración sin 0| Død snø | 14.0 |
 
-Pelicula con menor duración: (The Tooth Fairy,0.0)
 
-Pelicula con menor duración sin 0: (Død snø,14.0)
-
-Promedio duración con ceros: 106,875859
-
-Promedio duración sin ceros: 107,660722
+|Promedio duración con ceros| 106 | 875859 |
+|--|--|--|
+|Promedio duración sin ceros| 107 | 660722 |
 
 ![duración](https://user-images.githubusercontent.com/92696939/216456426-d3f148e2-96bc-4191-9c8c-a3754002d9cc.png)
 
