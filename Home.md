@@ -41,7 +41,7 @@ Tema: MoviesDB
 ## *2. ANALISIS DE COLUMNAS NUMERICAS*
 ### Presuspuesto / Budget
 
-|Pelicula con mayor presupuesto |Pirates of the Caribbean: On Stranger Tides | 380000000) |
+|Pelicula con mayor presupuesto |Pirates of the Caribbean: On Stranger Tides | 380000000   |
 | -- | -- | -- |
 |Pelicula con menor presupuesto| The Cat in the Hat | 0 |
 |Pelicula con menor presupuesto sin 0 | Modern Times | 1 |
@@ -96,23 +96,22 @@ Tema: MoviesDB
 
 ### Votos en Promedio / Vote Average
 
-Pelicula con mayor promedio de votos: (Stiff Upper Lips,10.0)
+|Pelicula con mayor promedio de votos| Stiff Upper Lips|10.0|
+|--|--|--|
+|Pelicula con menor promedio de votos| Black Water Transit|0.0|
+|Pelicula con menor promedio de votos sin 0| Dwegons|0.5|
 
-Pelicula con menor promedio de votos: (Black Water Transit,0.0)
-
-Pelicula con menor promedio de votos sin 0: (Dwegons,0.5)
-
-Promedio de votos en promedio con ceros: 6,092172
-
-Promedio de votos en promedio sin ceros: 6,173143 
+|Promedio de votos en promedio con ceros| 6|092172|
+|--|--|
+|Promedio de votos en promedio sin ceros| 6|173143 |
 
 ![votospromedio](https://user-images.githubusercontent.com/92696939/216456983-fb334e07-1b53-4a7e-8879-544bfe0357d0.png)
 
 ### Conteo de Votos / Vote Count
 
-Pelicula con mayor conteo de votos: (Inception,13752.0)
-
-Pelicula con menor conteo de votos: (Black Water Transit,0.0)
+|Pelicula con mayor conteo de votos|Inception|13752.0|
+|--|--|--|
+|Pelicula con menor conteo de votos| Black Water Transit|0.0|
 
 Pelicula con menor conteo de votos sin 0: (Déjà Vu,1.0)
 
