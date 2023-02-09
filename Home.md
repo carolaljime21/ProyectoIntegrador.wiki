@@ -51,7 +51,7 @@ Tema: MoviesDB
 |-- | -- |
 |Promedio presupuesto sin ceros | 548160 |
 
-![presupuestos](https://user-images.githubusercontent.com/92696939/216454730-8de7cb54-d355-409f-9b80-b91a4ab3a511.png)
+![image](https://user-images.githubusercontent.com/92696939/217856547-4c7cb474-c62d-4576-bfab-1bf6d9367405.png)
 
 ### Popularidad / Popularity
 
@@ -61,11 +61,11 @@ Tema: MoviesDB
 |Pelicula con menor popularidad (sin 0)| Alien Zone|3.7200000000000004E-4|
 
 
-|Promedio propularidad con ceros| 21,492301|
+|Promedio popularidad con ceros| 21,492301|
 |--|--|
 |Promedio popularidad sin ceros| 429898 |
 
-![popularidad](https://user-images.githubusercontent.com/92696939/216454993-04849c68-5a30-41b2-9e55-a291eeec269e.png)
+![image](https://user-images.githubusercontent.com/92696939/217857530-d49e9625-84a8-4f45-8fdb-aa695dca1c9c.png)
 
 ### Ingresos / Revenue
 
@@ -78,7 +78,7 @@ Tema: MoviesDB
 |--|--|--|
 |Promedio ingresos sin ceros| 117031352|915877 |
 
-![ingresos](https://user-images.githubusercontent.com/92696939/216455945-14af87c5-37d6-4f0f-acc5-5fd3d223ebaa.png)
+![image](https://user-images.githubusercontent.com/92696939/217857109-0ee68c37-9c78-43a4-b2a4-9c4e80d1bb6a.png)
 
 ### Tiempo Duración / Run Time 
 
@@ -92,7 +92,7 @@ Tema: MoviesDB
 |--|--|--|
 |Promedio duración sin ceros| 107 | 660722 |
 
-![duración](https://user-images.githubusercontent.com/92696939/216456426-d3f148e2-96bc-4191-9c8c-a3754002d9cc.png)
+![image](https://user-images.githubusercontent.com/92696939/217857221-a63a0485-26db-4ba1-8a40-7364d36ef409.png)
 
 ### Votos en Promedio / Vote Average
 
@@ -102,78 +102,79 @@ Tema: MoviesDB
 |Pelicula con menor promedio de votos sin 0| Dwegons|0.5|
 
 |Promedio de votos en promedio con ceros| 6|092172|
-|--|--|
+|--|--|--|
 |Promedio de votos en promedio sin ceros| 6|173143 |
 
-![votospromedio](https://user-images.githubusercontent.com/92696939/216456983-fb334e07-1b53-4a7e-8879-544bfe0357d0.png)
+![image](https://user-images.githubusercontent.com/92696939/217857363-2b1018cb-709e-4336-b31d-b33c7acebd28.png)
 
 ### Conteo de Votos / Vote Count
 
 |Pelicula con mayor conteo de votos|Inception|13752.0|
 |--|--|--|
 |Pelicula con menor conteo de votos| Black Water Transit|0.0|
+|Pelicula con menor conteo de votos sin 0| Déjà Vu|1.0|
 
-Pelicula con menor conteo de votos sin 0: (Déjà Vu,1.0)
+|Promedio de conteo de votos con ceros| 690 |217989|
+|--|--|--|
+|Promedio de conteo de votos sin ceros| 699|244252|
 
-Promedio de conteo de votos con ceros: 690,217989
+![image](https://user-images.githubusercontent.com/92696939/217858108-2e01c2c4-711a-46b4-8651-d49960a2b499.png)
 
-Promedio de conteo de votos sin ceros: 699,244252
-
-![conteovotos](https://user-images.githubusercontent.com/92696939/216457269-39f33e5c-4772-48b8-ba74-1d25165823c1.png)
 
 ## *3. ANALISIS DE COLUMNAS DE TEXTO*
 
 ### Genero / Genere
 
-El genero menos utilizado es: (Adventure Action Thriller Mystery,1) 
+|El genero menos utilizado es | Adventure Action Thriller Mystery | 1 |
+|--|--|--|
+|El genero mas utilizado es| Drama|370|
 
-El genero mas utilizado es: (Drama,370) 
-
-![genres](https://user-images.githubusercontent.com/92696939/216461987-4d357876-69cd-4d8e-af5a-1b72bd7bcc70.png)
+![image](https://user-images.githubusercontent.com/92696939/217858713-79616c25-b7d3-45b5-92d8-6079486c32f0.png)
 
 ### Lenguaje Original / Original Language
 
-El codigo menos utilizado es: (is,1) 
+|El codigo menos utilizado es| is |1| 
+|--|--|--|
+|El codigo mas utilizado es| en |4505|
 
-El codigo mas utilizado es: (en,4505)
-
-![lenguajeor](https://user-images.githubusercontent.com/92696939/216462020-37f56365-dbeb-4e07-b6e1-b69ba7cd2170.png)
+![image](https://user-images.githubusercontent.com/92696939/217859122-e0e3fd09-4fa5-42f8-93a1-99890394b2ee.png)
 
 ### Titulo Original / Original Title
 
-El titulo menos utilizado es: (Skyfall,1) 
-
-El titulo mas utilizado es: (Batman,2)
+|El titulo menos utilizado es | Skyfall |1| 
+|--|--|--|
+|El titulo mas utilizado es | Batman |2|
 
 ### Fecha de Lanzamiento / Release Date
 
-La fecha menos lanzamientos fue: (1996-07-24,1) 
+|La fecha menos lanzamientos fue| 1996-07-24|1|
+|--|--|--|
+|La fecha con mas lanzamientos fue| 2006-01-01|10|
 
-La fecha con mas lanzamientos fue: (2006-01-01,10)
-
-![date](https://user-images.githubusercontent.com/92696939/216462075-8c4b9f38-e7c7-4bf3-86a2-26b1b2adbd95.png)
+![image](https://user-images.githubusercontent.com/92696939/217859701-0419fe9e-af3a-424e-a214-e7775e42f7e0.png)
 
 ### Estado / Status
 
-El estado menos utilizado fue: (Post Production,3)
+|El estado menos utilizado fue| Post Production |3|
+|--|--|--|
+|El estado mas utilizado fue| Released |4795|
 
-El estado mas utilizado fue: (Released,4795)
-
-![status](https://user-images.githubusercontent.com/92696939/216462101-d008f03f-3a8b-44a2-ad96-7df130e9c172.png)
+![image](https://user-images.githubusercontent.com/92696939/217860201-483e3b68-a0fa-4e28-9a62-772ca05c438c.png)
 
 ### Titulo / Title
 
-El titulo con menos apariciones fue: (Down & Out With The Dolls,1) 
-
-El titulo con mas apariciones fue: (Batman,2) 
+|El titulo con menos apariciones fue| Down & Out With The Dolls |1| 
+|--|--|--|
+|El titulo con mas apariciones fue| Batman |2| 
 
 ### Director / Director
 
-El director con menos apariciones fue: (Greg Coolidge,1) 
+|El director con menos apariciones fue| Greg Coolidge |1| 
+|--|--|--|
+|El director con mas apariciones fue| Steven Spielberg |27| 
 
-El director con mas apariciones fue: (Steven Spielberg,27) 
+![image](https://user-images.githubusercontent.com/92696939/217860909-9936f7c5-494a-419d-96fe-d8ddb98b6c3c.png)
 
-![director](https://user-images.githubusercontent.com/92696939/216462881-f8c2883b-ab0a-4d99-ba2a-0c535e940b3c.png)
 
 
 
