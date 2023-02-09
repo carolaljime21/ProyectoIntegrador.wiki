@@ -175,6 +175,31 @@ Tema: MoviesDB
 
 ![image](https://user-images.githubusercontent.com/92696939/217860909-9936f7c5-494a-419d-96fe-d8ddb98b6c3c.png)
 
+## 3. CREW
+
+### Director / Director 
+
+![image](https://user-images.githubusercontent.com/92696939/217960230-b8d68a59-f161-4a74-a017-23033e1643e8.png)
+
+### Pagina de inicio / Home Page
+
+![image](https://user-images.githubusercontent.com/92696939/217960325-b59adc7b-0ad2-4e91-a751-5d79c99f77dd.png)
+
+### Palabras Clave / Keywords
+
+![image](https://user-images.githubusercontent.com/92696939/217960392-9d4e5b93-6d5e-44c6-9383-a0237e752e13.png)
+
+### Peliculas / Movies
+
+![image](https://user-images.githubusercontent.com/92696939/217960495-051f8e35-cbd6-4419-ab7f-e8308050fc18.png)
+
+### Compañías de Producción / Production Companies
+
+![image](https://user-images.githubusercontent.com/92696939/217960630-b5093394-a76f-4501-8d63-161ba6c3b39b.png)
+
+### Paises / Countres 
+
+![image](https://user-images.githubusercontent.com/92696939/217960700-8f5fc27b-6935-4882-8e4f-f7bc9f3e2b8d.png)
 
 
 
